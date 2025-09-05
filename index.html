@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PWA Starter</title>
+
+
+<!-- PWA: theme + manifest -->
+<meta name="theme-color" content="#0f172a" />
+<link rel="manifest" href="./manifest.webmanifest" />
+
+
+<!-- iOS support -->
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="apple-touch-icon" href="./icons/icon-192.png" />
+
+
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<header>
+<h1>✅ PWA Starter (Vanilla JS)</h1>
+<button id="installBtn" hidden>Install App</button>
+</header>
+
+
+<main>
+<p>You're online. This page will work offline after the first load.</p>
+<p>Try: turn off the internet and refresh — you should see the offline page for navigations.</p>
+</main>
+
+
+<footer>
+<small>Theme color & SW caching included. Edit freely.</small>
+</footer>
+
+
+<script src="./app.js" type="module"></script>
+</body>
+</html>
